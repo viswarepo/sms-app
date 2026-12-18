@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.7</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
     <groupId>com.sms</groupId>
@@ -20,7 +20,6 @@
         <module>subscription-service</module>
         <module>billing-payment-service</module>
         <module>alert-notification-service</module>
-        <module>ai-service</module>
     </modules>
 
     <properties>
