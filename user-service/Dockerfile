@@ -1,4 +1,9 @@
-FROM ubuntu:latest
-LABEL authors="Viswanathan"
+FROM eclipse-temurin:21-jre
 
-ENTRYPOINT ["top", "-b"]
+WORKDIR /app
+
+COPY target/user-service-*.jar app.jar
+
+EXPOSE 8090
+
+ENTRYPOINT ["java","-jar","app.jar"]

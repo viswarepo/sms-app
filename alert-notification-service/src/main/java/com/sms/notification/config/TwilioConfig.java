@@ -8,9 +8,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class TwilioConfig {
 
-
     private String accountSid;
-
 
     private String authToken;
 

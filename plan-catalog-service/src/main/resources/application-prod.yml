@@ -1,6 +1,6 @@
 server:
   port: 9088
-
+spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/plan_db
     username: plan_user

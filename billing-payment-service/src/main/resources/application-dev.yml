@@ -1,6 +1,6 @@
 server:
   port: 9099
-
+spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/billing_db
     username: bill_user

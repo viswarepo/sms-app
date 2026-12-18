@@ -4,7 +4,17 @@ spring:
   profiles:
     active: dev
 management:
+  tracing:
+    sampling:
+      probability: 1.0
+    opentelemetry:
+      tracing:
+        export:
+          otlp:
+            endpoint: http://localhost:4318/v1/traces
   endpoints:
+    health:
+      show-details: always
     web:
       exposure:
         include: health,info,metrics,prometheus

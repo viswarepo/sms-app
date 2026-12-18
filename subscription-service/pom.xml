@@ -10,6 +10,7 @@
 	<artifactId>subscription-service</artifactId>
     <version>0.1.0</version>
     <name>subscription-service</name>
+    <packaging>jar</packaging>
     <description>subscription for the subscription management system</description>
 
     <url/>

@@ -1,6 +1,6 @@
 server:
   port: 9097
-
+spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/sub_db
     username: sub_user

@@ -22,7 +22,7 @@ public class WebhookService {
     private final String twilioAuthToken;
 
     public WebhookService(NotificationService notificationService,
-                           String mailgunSigningKey,
+                          String mailgunSigningKey,
                           String twilioAuthToken) {
         this.notificationService = notificationService;
         this.mailgunSigningKey = mailgunSigningKey;

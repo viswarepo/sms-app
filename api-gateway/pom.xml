@@ -8,6 +8,7 @@
     <artifactId>api-gateway</artifactId>
     <version>0.1.0</version>
     <name>api-gateway</name>
+    <packaging>jar</packaging>
     <description>api gateway for the subscription management system</description>
 
     <url/>

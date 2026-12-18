@@ -1,6 +1,6 @@
 server:
   port: 9095
-
+spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/notify_db
     username: notify_user
